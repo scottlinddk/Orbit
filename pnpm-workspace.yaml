@@ -5,3 +5,10 @@ packages:
   - packages/adapters/*
   - packages/modules/*
   - packages/integrations/*
+
+# Pins transitive packages to versions that fix known advisories. Remove an entry once the
+# package that pulls it in ships a fixed range of its own.
+overrides:
+  cross-spawn: ^7.1.2
+  glob: ^14.0.7
+  minimatch: ^11.0.10
