@@ -15,7 +15,7 @@
     "@orbit/application": "workspace:*",
     "@orbit/widget-sdk": "workspace:*",
     "liquidjs": "10.28.0",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "zod": "^4.0.0"
   },
   "devDependencies": {
